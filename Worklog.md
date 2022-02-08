@@ -1,1 +1,123 @@
-Worklog
+
+<h1> 어떤 일을 하였나요?  </h1>
+토글을 클릭해주세요! 
+<br>
+<br>
+<br>
+<details>
+<summary>김준영</summary>
+<ul>
+<li><a href="https://github.com/candymask0712" alt="1"><img src="https://img.shields.io/badge/Github-kimjunyoung-red?style=plastic&logo=GitHub&logoColor=red"/></a></li>
+  <li>Position: Front-end</li>
+  <li>Stack: </li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>Figma를 활용한 와이어프레임 작성</li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Front</strong>
+    <ul>
+      <li>OAuth 2.0 통한 클라이언트 로그인 구현</li>
+      <li>JWT 토큰을 활용한 로그인 기능 구현</li>
+      <li>socket.io를 활용한 채팅 기능 구현</li>
+    </ul>
+  </li>  
+</ul>
+<ul>
+</details>
+<br>
+
+
+
+<details>
+<summary>박다현</summary>
+<ul>
+<li><a href="https://github.com/dahyeon11" alt="1"><img src="https://img.shields.io/badge/Github-parkdahyun-green?style=plastic&logo=GitHub&logoColor=green"/></a></li>
+  <li>Position: Front-end</li>
+  <li>Stack: </li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>Swagger를 이용해 API 문서 작성</li>
+      <li>도메인 구입 및 HTTPS 최초 배포</li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Back-end</strong>
+    <ul>
+      <li>JWT 인증 구현</li>
+    </ul>
+  </li>  
+</ul>
+<ul>
+</details>
+<br>
+
+
+
+<details>
+<summary>박예린</summary>
+<ul>
+<li><a href="https://github.com/lvest" alt="1"><img src="https://img.shields.io/badge/Github-parkyerin-red?style=plastic&logo=GitHub&logoColor=red"/></a></li>
+  <li>Position: Front-end</li>
+  <li>Stack: </li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>wireframe 작성</li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Front-end</strong>
+    <ul>
+    </ul>
+  </li>  
+</ul>
+<ul>
+</details>
+<br>
+
+
+
+<details>
+<summary>장호진</summary>
+<ul>
+<li><a href="https://github.com/onewithtruth" alt="1"><img src="https://img.shields.io/badge/Github-janghojin-green?style=plastic&logo=GitHub&logoColor=green"/></a></li>
+  <li>Position: Back-end</li>
+  <li>Stack: React Native, NODE js, EXPRESS, MYSql, Sequelize, React-Hooks, </li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>아이디어 기획</li>
+      <li>work flow 기획</li>
+      <li>application data flow 기획</li>
+      <li></li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Back-end</strong>
+    <ul>
+      <li>OAuth 2.0 구성</li>
+      <li>업무2</li>
+      <li>업무3</li>
+      <li>업무4</li>
+    </ul>
+  </li>  
+</ul>
+<ul>
+</details>
+<br>
