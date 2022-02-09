@@ -5,7 +5,7 @@ Welcome to the comong wiki!
 
 ## LOGO
 
-![logo](https://imagedelivery.net/BOKuAiJyROlMLXwCcBYMqQ/35023bd9-c72a-4580-4dea-ec91f2974200/public)
+![logo](https://imagedelivery.net/BOKuAiJyROlMLXwCcBYMqQ/d21b847d-9a10-48f3-4385-374829777500/public)
 
 ## ✨ Project
 
