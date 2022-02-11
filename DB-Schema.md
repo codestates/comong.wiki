@@ -4,7 +4,6 @@ DB-Schema
 <summary>DB-Schema</summary>
 
 
-
 -- MySQL Workbench Forward Engineering
 
 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0;
@@ -179,8 +178,8 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`item_inventory` (
   CONSTRAINT `fk_item_inventory_item1`
     FOREIGN KEY (`item_id`)
     REFERENCES `comongDB`.`item` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
 ENGINE = InnoDB;
 
 
@@ -202,8 +201,8 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`user_payment` (
   CONSTRAINT `fk_user_payment_user1`
     FOREIGN KEY (`user_id`)
     REFERENCES `comongDB`.`user` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
 ENGINE = InnoDB;
 
 
@@ -227,8 +226,8 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`user_address` (
   CONSTRAINT `fk_user_address_user1`
     FOREIGN KEY (`user_id`)
     REFERENCES `comongDB`.`user` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
 ENGINE = InnoDB;
 
 
@@ -272,13 +271,13 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`order_detail_has_item` (
   CONSTRAINT `fk_order_detail_has_item_order_detail1`
     FOREIGN KEY (`order_detail_id`)
     REFERENCES `comongDB`.`order_detail` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION,
+    ON DELETE CASCADE
+    ON UPDATE CASCADE,
   CONSTRAINT `fk_order_detail_has_item_item1`
     FOREIGN KEY (`item_id`)
     REFERENCES `comongDB`.`item` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
 ENGINE = InnoDB;
 
 
@@ -294,13 +293,13 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`order_detail_has_order` (
   CONSTRAINT `fk_order_detail_has_order_order_detail1`
     FOREIGN KEY (`order_detail_id`)
     REFERENCES `comongDB`.`order_detail` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION,
+    ON DELETE CASCADE
+    ON UPDATE CASCADE,
   CONSTRAINT `fk_order_detail_has_order_order1`
     FOREIGN KEY (`order_id`)
     REFERENCES `comongDB`.`order` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
 ENGINE = InnoDB;
 
 
@@ -338,13 +337,13 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`chat_has_user` (
   CONSTRAINT `fk_chat_has_user_chat1`
     FOREIGN KEY (`chat_id`)
     REFERENCES `comongDB`.`chat` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION,
+    ON DELETE CASCADE
+    ON UPDATE CASCADE,
   CONSTRAINT `fk_chat_has_user_user1`
     FOREIGN KEY (`user_id`)
     REFERENCES `comongDB`.`user` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
 ENGINE = InnoDB
 DEFAULT CHARACTER SET = utf8;
 
@@ -361,49 +360,27 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`user_payment_has_order` (
   CONSTRAINT `fk_user_payment_has_order_user_payment1`
     FOREIGN KEY (`user_payment_id`)
     REFERENCES `comongDB`.`user_payment` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION,
+    ON DELETE CASCADE
+    ON UPDATE CASCADE,
   CONSTRAINT `fk_user_payment_has_order_order1`
     FOREIGN KEY (`order_id`)
     REFERENCES `comongDB`.`order` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
 ENGINE = InnoDB;
 
 
 -- -----------------------------------------------------
--- Table `comongDB`.`shopping cart`
+-- Table `comongDB`.`shopping_cart`
 -- -----------------------------------------------------
-CREATE TABLE IF NOT EXISTS `comongDB`.`shopping cart` (
+CREATE TABLE IF NOT EXISTS `comongDB`.`shopping_cart` (
   `id` INT NOT NULL AUTO_INCREMENT,
   `user_id` INT NOT NULL,
   PRIMARY KEY (`id`),
-  INDEX `fk_shopping cart_user1_idx` (`user_id` ASC) VISIBLE,
-  CONSTRAINT `fk_shopping cart_user1`
+  INDEX `fk_shopping_cart_user1_idx` (`user_id` ASC) VISIBLE,
+  CONSTRAINT `fk_shopping_cart_user1`
     FOREIGN KEY (`user_id`)
     REFERENCES `comongDB`.`user` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
-ENGINE = InnoDB;
-
-
--- -----------------------------------------------------
--- Table `comongDB`.`order_detail_has_shopping cart`
--- -----------------------------------------------------
-CREATE TABLE IF NOT EXISTS `comongDB`.`order_detail_has_shopping cart` (
-  `order_detail_id` INT NOT NULL,
-  `shopping cart_id` INT NOT NULL,
-  PRIMARY KEY (`order_detail_id`, `shopping cart_id`),
-  INDEX `fk_order_detail_has_shopping cart_shopping cart1_idx` (`shopping cart_id` ASC) VISIBLE,
-  INDEX `fk_order_detail_has_shopping cart_order_detail1_idx` (`order_detail_id` ASC) VISIBLE,
-  CONSTRAINT `fk_order_detail_has_shopping cart_order_detail1`
-    FOREIGN KEY (`order_detail_id`)
-    REFERENCES `comongDB`.`order_detail` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION,
-  CONSTRAINT `fk_order_detail_has_shopping cart_shopping cart1`
-    FOREIGN KEY (`shopping cart_id`)
-    REFERENCES `comongDB`.`shopping cart` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = InnoDB;
@@ -426,8 +403,8 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`shipping` (
   CONSTRAINT `fk_shipping_order1`
     FOREIGN KEY (`order_id`)
     REFERENCES `comongDB`.`order` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
 ENGINE = InnoDB;
 
 
@@ -445,12 +422,12 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`user_payment_has_shipping` (
     FOREIGN KEY (`user_payment_id`)
     REFERENCES `comongDB`.`user_payment` (`id`)
     ON DELETE NO ACTION
-    ON UPDATE NO ACTION,
+    ON UPDATE CASCADE,
   CONSTRAINT `fk_user_payment_has_shipping_shipping1`
     FOREIGN KEY (`shipping_id` , `shipping_order_id`)
     REFERENCES `comongDB`.`shipping` (`id` , `order_id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
 ENGINE = InnoDB;
 
 
@@ -466,20 +443,99 @@ CREATE TABLE IF NOT EXISTS `comongDB`.`item_inventory_has_order_detail` (
   CONSTRAINT `fk_item_inventory_has_order_detail_item_inventory1`
     FOREIGN KEY (`item_inventory_id`)
     REFERENCES `comongDB`.`item_inventory` (`id`)
-    ON DELETE NO ACTION
-    ON UPDATE NO ACTION,
+    ON DELETE CASCADE
+    ON UPDATE CASCADE,
   CONSTRAINT `fk_item_inventory_has_order_detail_order_detail1`
     FOREIGN KEY (`order_detail_id`)
     REFERENCES `comongDB`.`order_detail` (`id`)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
+ENGINE = InnoDB;
+
+
+-- -----------------------------------------------------
+-- Table `comongDB`.`shopping_cart_has_order_detail`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `comongDB`.`shopping_cart_has_order_detail` (
+  `shopping_cart_id` INT NOT NULL,
+  `order_detail_id` INT NOT NULL,
+  PRIMARY KEY (`shopping_cart_id`, `order_detail_id`),
+  INDEX `fk_shopping_cart_has_order_detail_order_detail1_idx` (`order_detail_id` ASC) VISIBLE,
+  INDEX `fk_shopping_cart_has_order_detail_shopping_cart1_idx` (`shopping_cart_id` ASC) VISIBLE,
+  CONSTRAINT `fk_shopping_cart_has_order_detail_shopping_cart1`
+    FOREIGN KEY (`shopping_cart_id`)
+    REFERENCES `comongDB`.`shopping_cart` (`id`)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE,
+  CONSTRAINT `fk_shopping_cart_has_order_detail_order_detail1`
+    FOREIGN KEY (`order_detail_id`)
+    REFERENCES `comongDB`.`order_detail` (`id`)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE)
+ENGINE = InnoDB;
+
+
+-- -----------------------------------------------------
+-- Table `comongDB`.`comment`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `comongDB`.`comment` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `contents` VARCHAR(300) NULL,
+  `image_src` VARCHAR(255) NULL,
+  `createdAt` DATETIME NULL DEFAULT CURRENT_TIMESTAMP,
+  `updatedAt` DATETIME NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`))
+ENGINE = InnoDB;
+
+
+-- -----------------------------------------------------
+-- Table `comongDB`.`comment_has_user`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `comongDB`.`comment_has_user` (
+  `comment_id` INT NOT NULL,
+  `user_id` INT NOT NULL,
+  PRIMARY KEY (`comment_id`, `user_id`),
+  INDEX `fk_comment_has_user_user1_idx` (`user_id` ASC) VISIBLE,
+  INDEX `fk_comment_has_user_comment1_idx` (`comment_id` ASC) VISIBLE,
+  CONSTRAINT `fk_comment_has_user_comment1`
+    FOREIGN KEY (`comment_id`)
+    REFERENCES `comongDB`.`comment` (`id`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION,
+  CONSTRAINT `fk_comment_has_user_user1`
+    FOREIGN KEY (`user_id`)
+    REFERENCES `comongDB`.`user` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = InnoDB;
 
 
+-- -----------------------------------------------------
+-- Table `comongDB`.`item_has_comment`
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `comongDB`.`item_has_comment` (
+  `item_id` INT NOT NULL,
+  `comment_id` INT NOT NULL,
+  PRIMARY KEY (`item_id`, `comment_id`),
+  INDEX `fk_item_has_comment_comment1_idx` (`comment_id` ASC) VISIBLE,
+  INDEX `fk_item_has_comment_item1_idx` (`item_id` ASC) VISIBLE,
+  CONSTRAINT `fk_item_has_comment_item1`
+    FOREIGN KEY (`item_id`)
+    REFERENCES `comongDB`.`item` (`id`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION,
+  CONSTRAINT `fk_item_has_comment_comment1`
+    FOREIGN KEY (`comment_id`)
+    REFERENCES `comongDB`.`comment` (`id`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION)
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8;
+
+
 SET SQL_MODE=@OLD_SQL_MODE;
 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
-
 
 
 
