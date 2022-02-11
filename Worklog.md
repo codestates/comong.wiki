@@ -38,7 +38,7 @@
 <summary>박다현</summary>
 <ul>
 <li><a href="https://github.com/dahyeon11" alt="1"><img src="https://img.shields.io/badge/Github-parkdahyun-green?style=plastic&logo=GitHub&logoColor=green"/></a></li>
-  <li>Position: Front-end</li>
+  <li>Position: Back-end</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
     <ul>
