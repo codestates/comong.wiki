@@ -543,4 +543,4 @@ SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
 </details>
 
 
-![DB-Schema](https://imagedelivery.net/BOKuAiJyROlMLXwCcBYMqQ/0d7d36a0-49f5-4753-ed07-16373b66a100/pictures)
+![DB-Schema](https://imagedelivery.net/BOKuAiJyROlMLXwCcBYMqQ/0d7d36a0-49f5-4753-ed07-16373b66a100/public)
