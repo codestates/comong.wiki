@@ -33,7 +33,7 @@ Welcome to the comong wiki!
 <img src="https://img.shields.io/badge/Git-003545?style=for-the-badge&logo=Git&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=black" height="50">
-<img src="https://img.shields.io/badge/mac OS-000000?style=for-the-badge&logo=macOS&logoColor=black" height="50">
+<img src="https://img.shields.io/badge/mac OS-000000?style=for-the-badge&logo=macOS&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/Windows-61DAFB?style=for-the-badge&logo=Windows&logoColor=black" height="50">
 <img src="https://img.shields.io/badge/Discord-1572B6?style=for-the-badge&logo=Discord&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/Visual Studio Code-007ACC?style=for-the-badge&logo=VisualStudioCode&logoColor=white" height="50">
