@@ -28,7 +28,7 @@ Welcome to the comong wiki!
 <img src="https://img.shields.io/badge/TypeScript-007396?style=for-the-badge&logo=TypeScript&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=for-the-badge&logo=AmazonAWS&logoColor=white" height="50">
-<img src="https://img.shields.io/badge/Cloudflare-E34F26?style=for-the-badge&logo=Cloudflare&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=Socket.io&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/Git-003545?style=for-the-badge&logo=Git&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" height="50">
