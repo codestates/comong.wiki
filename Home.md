@@ -23,10 +23,10 @@ Welcome to the comong wiki!
 - 반응형 웹을 구현하여 모바일과 PC에서 편리하게 이용할 수 있습니다
 
 ## ✨ Languages and Tools
-- # General
+### - General
 <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="50">
 <img src="https://img.shields.io/badge/TypeScript-007396?style=for-the-badge&logo=TypeScript&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="50">
 
-- # Front-end
-- # Back-end
+### - Front-end
+### - Back-end
