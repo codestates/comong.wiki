@@ -35,6 +35,7 @@ Welcome to the comong wiki!
 <img src="https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="50">
 <img src="https://img.shields.io/badge/Windows-61DAFB?style=for-the-badge&logo=Windows&logoColor=black" height="50">
 <img src="https://img.shields.io/badge/Discord-1572B6?style=for-the-badge&logo=Discord&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/Visual Studio Code-007ACC?style=for-the-badge&logo=VisualStudioCode&logoColor=white" height="50">
 
 ### - Front-end
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black" height="50">
