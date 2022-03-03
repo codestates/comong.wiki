@@ -36,11 +36,12 @@ Welcome to the comong wiki!
 <img src="https://img.shields.io/badge/Windows-61DAFB?style=for-the-badge&logo=Windows&logoColor=black" height="50">
 <img src="https://img.shields.io/badge/Discord-1572B6?style=for-the-badge&logo=Discord&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/Visual Studio Code-007ACC?style=for-the-badge&logo=VisualStudioCode&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" height="50">
 
 ### - Front-end
 <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black" height="50">
-<img src="https://img.shields.io/badge/Redux-61DAFB?style=for-the-badge&logo=Redux&logoColor=black" height="50">
-<img src="https://img.shields.io/badge/Redux toolkit-61DAFB?style=for-the-badge&logo=Redux&logoColor=black" height="50">
+<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=Redux&logoColor=black" height="50">
+<img src="https://img.shields.io/badge/Redux toolkit-764ABC?style=for-the-badge&logo=Redux&logoColor=black" height="50">
 <img src="https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/styled components-F8DC75?style=for-the-badge&logo=styled-components&logoColor=black" height="50">
