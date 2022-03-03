@@ -48,3 +48,6 @@ Welcome to the comong wiki!
 <img src="https://img.shields.io/badge/nestjs-E34F26?style=for-the-badge&logo=nestjs&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/Express-F80000?style=for-the-badge&logo=Express&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/Sequelize-0769AD?style=for-the-badge&logo=Sequelize&logoColor=white" height="50">
+
+### - Others..
+<img src="https://img.shields.io/badge/Coffee-5B4638?style=for-the-badge&logo=BuyMeACoffee&logoColor=white" height="50">
