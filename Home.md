@@ -44,7 +44,7 @@ Welcome to the comong wiki!
 <img src="https://img.shields.io/badge/Redux toolkit-764ABC?style=for-the-badge&logo=Redux&logoColor=black" height="50">
 <img src="https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="50">
-<img src="https://img.shields.io/badge/styled components-F8DC75?style=for-the-badge&logo=styled-components&logoColor=black" height="50">
+<img src="https://img.shields.io/badge/styled components-DB7093?style=for-the-badge&logo=styled-components&logoColor=black" height="50">
 
 ### - Back-end
 <img src="https://img.shields.io/badge/nestjs-E34F26?style=for-the-badge&logo=nestjs&logoColor=white" height="50">
