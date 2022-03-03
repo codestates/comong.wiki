@@ -27,6 +27,24 @@ Welcome to the comong wiki!
 <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="50">
 <img src="https://img.shields.io/badge/TypeScript-007396?style=for-the-badge&logo=TypeScript&logoColor=white" height="50">
 <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=for-the-badge&logo=AmazonAWS&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/Cloudflare-E34F26?style=for-the-badge&logo=Cloudflare&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/Socket.io-4FC08D?style=for-the-badge&logo=Socket.io&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/Git-003545?style=for-the-badge&logo=Git&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="50">
+<img src="https://img.shields.io/badge/Windows-FCC624?style=for-the-badge&logo=Windows&logoColor=black" height="50">
+<img src="https://img.shields.io/badge/Discord-1572B6?style=for-the-badge&logo=Discord&logoColor=white" height="50">
 
 ### - Front-end
+<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black" height="50">
+<img src="https://img.shields.io/badge/Redux-61DAFB?style=for-the-badge&logo=Redux&logoColor=black" height="50">
+<img src="https://img.shields.io/badge/Redux toolkit-61DAFB?style=for-the-badge&logo=Redux&logoColor=black" height="50">
+<img src="https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/styled components-F8DC75?style=for-the-badge&logo=styled-components&logoColor=black" height="50">
+
 ### - Back-end
+<img src="https://img.shields.io/badge/nestjs-E34F26?style=for-the-badge&logo=nestjs&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/Express-F80000?style=for-the-badge&logo=Express&logoColor=white" height="50">
+<img src="https://img.shields.io/badge/Sequelize-0769AD?style=for-the-badge&logo=Sequelize&logoColor=white" height="50">
