@@ -21,3 +21,8 @@ Welcome to the comong wiki!
 - 상품 검색 시 카테고리로 필터링하여 조회할 수 있습니다
 - 사용자간 채팅 기능을 통해 실시간으로 거래정보를 교환할 수 있습니다 
 - 반응형 웹을 구현하여 모바일과 PC에서 편리하게 이용할 수 있습니다
+
+## ✨ Languages and Tools
+- General
+- Front-end
+- Back-end
