@@ -112,7 +112,7 @@
     <strong>Back-end</strong>
     <ul>
       <li>OAuth 2.0 구성</li>
-      <li>업무2</li>
+      <li>결재모듈 구성</li>
       <li>업무3</li>
       <li>업무4</li>
     </ul>
