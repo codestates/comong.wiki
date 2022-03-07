@@ -45,20 +45,26 @@
       <li>
     <strong>Basic</strong>
     <ul>
-      <li>Swagger를 이용해 API 설계 및 문서 작성</li>
-      <li>도메인 구입 및 HTTPS 최초 배포</li>
-      <li>테스트 서버 관리</li>
       <li>더미 데이터 생성을 위해 cheerio와 puppeteer를 사용한 정적/동적 웹 크롤링</li>
-      <li>puppeteer를 이용한 동적 웹 크롤링</li>
-      <li></li>
       </li>
       </li>
     </ul>
 <ul>
 <li>
+    <strong>Front</strong>
+    <ul>
+      <li>Toast UI Editor를 사용해 판매자 상품 등록 페이지 구현</li>
+    </ul>
+  </li>  
+</ul>
+
+<li>
     <strong>Back-end</strong>
     <ul>
-      <li>JWT 인증 구현</li>
+      <li>Swagger를 이용해 API 설계 및 문서 작성</li>
+      <li>도메인 구입 및 HTTPS 최초 배포</li>
+      <li>테스트 서버 관리</li>
+      <li></li>
     </ul>
   </li>  
 </ul>
