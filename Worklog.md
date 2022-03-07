@@ -5,11 +5,11 @@
 <br>
 <br>
 <details>
-<summary>김준영</summary>
+<summary>김준영(팀장)</summary>
 <ul>
 <li><a href="https://github.com/candymask0712" alt="1"><img src="https://img.shields.io/badge/Github-kimjunyoung-red?style=plastic&logo=GitHub&logoColor=red"/></a></li>
   <li>Position: Front-end</li>
-  <li>Stack: </li>
+  <li>Stack: TypeScript, React, Redux, Redux Toolkit, Styled-Component  </li>
   <li><span>Contributions</span>
     <ul>
       <li>
@@ -22,9 +22,11 @@
 <li>
     <strong>Front</strong>
     <ul>
-      <li>OAuth 2.0 통한 클라이언트 로그인 구현</li>
-      <li>JWT 토큰을 활용한 로그인 기능 구현</li>
-      <li>socket.io를 활용한 채팅 기능 구현</li>
+      <li>메인/상품상세 페이지 작성</li>
+      <li>장바구니 및 결제 기능 구현</li>
+      <li>검색 및 실시간 인기검색어 기능</li>
+<li>캐러샐, 무한스크롤 구현</li>
+<li>로딩 인디케이터 구현</li>
     </ul>
   </li>  
 </ul>
