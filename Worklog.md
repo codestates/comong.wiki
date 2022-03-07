@@ -95,7 +95,7 @@
 <ul>
 <li><a href="https://github.com/onewithtruth" alt="1"><img src="https://img.shields.io/badge/Github-janghojin-green?style=plastic&logo=GitHub&logoColor=green"/></a></li>
   <li>Position: Back-end</li>
-  <li>Stack: Javascript, Typescript, React Native, NODE js, EXPRESS, MYsql, Sequelize, React-Hooks, Nest.js,  </li>
+  <li>Stack: Javascript, Typescript, React Native, NODE js, EXPRESS, Mysql, Sequelize, React-Hooks, Nest.js,  </li>
   <li><span>Contributions</span>
     <ul>
       <li>
