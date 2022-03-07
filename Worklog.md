@@ -104,7 +104,7 @@
       <li>아이디어 기획</li>
       <li>work flow 기획</li>
       <li>application data flow 기획</li>
-      <li></li>
+      <li>DB Structure 기획</li>
       </li>
     </ul>
 <ul>
