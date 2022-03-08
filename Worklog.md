@@ -108,7 +108,7 @@
 <ul>
 <li><a href="https://github.com/onewithtruth" alt="1"><img src="https://img.shields.io/badge/Github-janghojin-green?style=plastic&logo=GitHub&logoColor=green"/></a></li>
   <li>Position: Back-end</li>
-  <li>Stack: Javascript, Typescript, React Native, NODE js, EXPRESS, Mysql, Sequelize, React-Hooks, Nest.js,  </li>
+  <li>Stack: Javascript, Typescript, React Native, Node.js, EXPRESS, Mysql, Sequelize, React-Hooks, Nest.js,  </li>
   <li><span>Contributions</span>
     <ul>
       <li>
@@ -118,7 +118,7 @@
       <li>work flow 기획</li>
       <li>application data flow 기획</li>
       <li>DB Structure 기획</li>
-      </li>
+      <li>어플리케이션 배포</li>
     </ul>
 <ul>
 <li>
