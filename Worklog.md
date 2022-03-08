@@ -119,6 +119,7 @@
       <li>application data flow 기획</li>
       <li>DB Structure 기획</li>
       <li>어플리케이션 배포</li>
+      </li>
     </ul>
 <ul>
 <li>
