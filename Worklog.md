@@ -128,7 +128,6 @@
       <li>OAuth 2.0 구성</li>
       <li>주문 및 결제모듈 구성</li>
       <li>주문 및 결제정보 Real time push notification 구성</li>
-      <li>업무4</li>
     </ul>
   </li>  
 </ul>
