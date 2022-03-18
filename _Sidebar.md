@@ -9,5 +9,6 @@
   - [Final App View](https://github.com/codestates/comong/wiki/Final-App-View)
   - [API](https://github.com/codestates/comong/wiki/API)
   - [FlowChart](https://github.com/codestates/comong/wiki/FlowChart)
+  - [Sequence Diagram](https://github.com/codestates/comong/wiki/Sequence-Diagram)
 
 - [기술 레퍼런스](https://github.com/codestates/comong/wiki/reference)
