@@ -81,19 +81,29 @@
 <ul>
 <li><a href="https://github.com/lvest" alt="1"><img src="https://img.shields.io/badge/Github-parkyerin-red?style=plastic&logo=GitHub&logoColor=red"/></a></li>
   <li>Position: Front-end</li>
-  <li>Stack: </li>
+  <li>Stack: Javascript, TypeScript, React, Redux, Redux Toolkit, Socket.IO, Styled-Component </li>
   <li><span>Contributions</span>
     <ul>
       <li>
     <strong>Basic</strong>
     <ul>
-      <li>wireframe 작성</li>
+      <li>Figma를 활용한 와이어프레임 작성</li>
       </li>
     </ul>
 <ul>
 <li>
     <strong>Front-end</strong>
     <ul>
+      <li>중첩라우팅으로 회원 타입을 구분한 회원가입 </li>
+      <li>다음 주소 검색 API를 활용한 유저 배송지 등록</li>
+      <li>이메일 로그인, 로그아웃 </li>
+      <li>OAuth2.0 소셜 회원가입 및 로그인 (카카오, 구글) </li>
+      <li>회원 정보 수정 / 탈퇴 </li>
+      <li>조건에 따른 주문 내역 조회 </li>
+      <li>후기 쓰기(별점, 상품평, 이미지 등록)/ 삭제 </li>
+      <li>판매 내역 조회, 배송 상태 변경</li>
+      <li>Socket.IO를 활용한 실시간 알림 </li>
+      <li>Web Notification API를 활용한 푸쉬 알림</li>
     </ul>
   </li>  
 </ul>
