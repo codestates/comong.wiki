@@ -3,7 +3,7 @@ Welcome to the comong wiki!
 
 # 프로젝트 소개
 
-## LOGO
+## ✨ LOGO
 
 ![logo](https://imagedelivery.net/BOKuAiJyROlMLXwCcBYMqQ/9cb76ebb-2ba7-4998-40d8-056e6fe5d700/public)
 
