@@ -66,7 +66,6 @@
       <li>Swagger를 이용해 API 설계 및 문서 작성</li>
       <li>도메인 구입 및 HTTPS 최초 배포</li>
       <li>테스트 서버 관리</li>
-      <li></li>
     </ul>
   </li>  
 </ul>
