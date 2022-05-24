@@ -1,1 +1,1 @@
-[Prototype 바로가기](https://www.figma.com/file/2pNOzhVX2JcKCHWHzh4Yc0/4-weeks-project?node-id=17%3A320)
+[코몽 서비스 Prototype 바로가기 링크](https://www.figma.com/file/2pNOzhVX2JcKCHWHzh4Yc0/4-weeks-project?node-id=17%3A320)
