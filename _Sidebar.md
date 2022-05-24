@@ -6,9 +6,6 @@
   - [Requirements](https://github.com/codestates/comong/wiki/Requirements)
   - [DB schema](https://github.com/codestates/comong/wiki/DB-Schema)
   - [Prototype](https://github.com/codestates/comong/wiki/Prototype)
-  - [Final App View](https://github.com/codestates/comong/wiki/Final-App-View)
   - [API](https://github.com/codestates/comong/wiki/API)
   - [FlowChart](https://github.com/codestates/comong/wiki/FlowChart)
   - [Sequence Diagram](https://github.com/codestates/comong/wiki/Sequence-Diagram)
-
-- [기술 레퍼런스](https://github.com/codestates/comong/wiki/reference)
